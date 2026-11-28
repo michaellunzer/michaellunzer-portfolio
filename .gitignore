@@ -56,7 +56,11 @@ typings/
 
 # gatsby files
 .cache/
-public
+# old Gatsby build output lives in public/; only the icons and manifest are source
+/public/*
+!/public/favicon*
+!/public/apple-touch-icon*
+!/public/manifest.webmanifest
 
 # Mac files
 .DS_Store
